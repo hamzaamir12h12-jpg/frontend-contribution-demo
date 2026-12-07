@@ -1,74 +1,54 @@
 <div align="center">
 
-<img src="assets/title.svg" alt="My Awesome Project" width="100%">
+<img src="title.svg" alt="Bug Hunter Lab" width="100%">
 
-<img src="assets/hero.gif" alt="Hero" width="360">
+<img src="hero.gif" alt="Hero" width="320">
 
-### 👋 Welcome to the Lab!
-
-![Status](https://img.shields.io/badge/status-building-ffd21f?style=for-the-badge)
-![Made with](https://img.shields.io/badge/made%20with-%E2%9D%A4-red?style=for-the-badge)
-![PRs](https://img.shields.io/badge/PRs-welcome-2ea44f?style=for-the-badge)
+### 😎 Assalam o Alaikum! Bugs se darna mana hai
 
 </div>
 
----
+## 🤔 Yeh Project Kya Hai?
 
-## 🧠 About
+> Sach batayein? Humein bhi poora nahi pata. Lekin **chal raha hai**, to haath mat lagana! 🙏
 
-> Yahan apne project ke baare mein 2-3 lines likhein: yeh kya karta hai aur kis ke liye hai.
+## 🕺 Jab Code Pehli Baar Mein Chal Jaye
 
-## 🎬 Hero ki Kahani
+<div align="center">
+<img src="dance.gif" alt="Khushi ka dance" width="240">
 
-<table>
-<tr>
-<td width="40%" align="center"><img src="assets/story.gif" alt="Story" width="240"></td>
-<td>
+*"Yeh kaise chal gaya?!"* 🤯
+</div>
 
-**🔧 Step 1: Build**<br>Idea ko code mein badlo.
+## 🎬 Developer ki Zindagi
 
-**🕶️ Step 2: Test**<br>Goggles lagao, bugs dhoondo.
+<div align="center">
+<img src="story.gif" alt="Developer ki kahani" width="220">
+</div>
 
-**⌚ Step 3: Launch**<br>Time ho gaya, ship karo!
+1. 🔧 **Subah:** "Aaj sab bugs khatam!"
+2. 🐛 **Dopahar:** 1 bug fix kiya, 7 naye paida ho gaye
+3. 😴 **Raat 2 baje:** "Kal dekhenge..."
 
-</td>
-</tr>
-</table>
-
-## ✨ Features
-
-| ⚡ Fast | 🛡️ Secure | 🎨 Stylish |
-|:---:|:---:|:---:|
-| Feature 1 | Feature 2 | Feature 3 |
-
-## 🚀 Getting Started
+## 🚀 Kaise Chalayein
 
 ```bash
 git clone https://github.com/USERNAME/REPO.git
 cd REPO
-# apni install / run commands yahan likhein
+# chai banao ☕, phir apni run command likho
+# na chale to: band karo, dobara chalao, dua karo 🤲
 ```
 
-## 🖼️ Gallery
+## ⚠️ Warning
 
-<div align="center">
-<img src="assets/panels.jpg" alt="Hero panels" width="320">
-</div>
-
-## 🌟 Cartoon Corner
-
-<div align="center">
-<img src="assets/friend-1.jpg" alt="Cartoon 1" height="220">
-<img src="assets/friend-2.jpg" alt="Cartoon 2" height="220">
-<img src="assets/poster.jpg" alt="Poster" height="220">
-
-<sub>Cartoon Corner ki images unke respective owners ki hain. Yeh fan use hai, koi official connection nahi.</sub>
-</div>
-
----
+| Cheez | Haalat |
+|:--|:--|
+| Code | Jugaad pe chal raha hai 🩹 |
+| Documentation | Yehi hai, isi pe guzara karo 📄 |
+| Neend | 404 Not Found 😵 |
 
 <div align="center">
 
-**⭐ Pasand aaye to star zaroor dena! ⭐**
+**⭐ Star do warna agla bug aapke code mein aayega! 👻**
 
 </div>
