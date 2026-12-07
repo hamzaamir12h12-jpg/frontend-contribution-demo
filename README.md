@@ -1,29 +1,28 @@
-# Ben vs. Talking Ben — Animated Cartoon Edition 🛸🐶🐍
+# Ben vs. Talking Ben 🛸🐶
 
-A fun, 100% **Python** single-page project featuring **moving animated cartoon GIFs**, zero backend, and maximum attitude.
+A 100% **Python** single-page project with **zero backend**, **zero database**, and **maximum attitude**.
 
 ---
 
-## Animated Cartoons in Action (Auto-Looping GIFs)
+## Animated Cartoons
 
-| Hero Time Kid | Talking Ben ("Ugh?" / "Ho-ho-ho!") |
+| Ben 10 | Talking Ben |
 | :---: | :---: |
-| <img src="./assets/ben10-animated.gif" width="260" alt="Animated Ben 10 GIF" /> | <img src="./assets/talking-ben-animated.gif" width="260" alt="Animated Talking Ben GIF" /> |
-| *Waving around like a bug isn't his problem.* | *Judging your code with zero mercy.* |
+| <img src="./assets/ben10.gif" width="250" alt="Ben 10" /> | <img src="./assets/ben.gif" width="250" alt="Talking Ben" /> |
+| *Presses the Omnitrix—gets a syntax error.* | *Checks your code, says "Ugh", and closes the laptop.* |
 
 ---
 
 ## Why This Exists
-
-* **Omnitrix vs. Python:** Ben presses the watch expecting a superpower, and Python casually serves a single page with a smile.
-* **Ben's Code Review:** You ask Ben if it's ready—he sighs, stares blankly, and gives you that classic reaction.
-* **No Backend Needed:** Pure Python + animated visuals, ready for GitHub and Vercel.
+- **No backend** because even a single page doesn't deserve server stress.
+- **Pure Python** so GitHub shows Python as the main language.
+- **Funny & simple** for GitHub and Vercel.
 
 ---
 
 ## Run Locally
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/ben-vs-talking-ben-python.git](https://github.com/YOUR_USERNAME/ben-vs-talking-ben-python.git)
-cd ben-vs-talking-ben-python
+git clone [https://github.com/YOUR_USERNAME/ben-vs-talking-ben.git](https://github.com/YOUR_USERNAME/ben-vs-talking-ben.git)
+cd ben-vs-talking-ben
 python app.py
