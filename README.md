@@ -4,7 +4,7 @@ A 100% **Python** single-page project with **zero backend**, **zero database**, 
 
 ---
 
-## Animated Cartoons
+## Animated Cartoons Ben 10 
 
 | Ben 10 | Talking Ben |
 | :---: | :---: |
@@ -20,7 +20,7 @@ A 100% **Python** single-page project with **zero backend**, **zero database**, 
 
 ---
 
-## Run Locally
+## Run Locally or use github / vercel
 
 ```bash
 git clone [https://github.com/YOUR_USERNAME/ben-vs-talking-ben.git](https://github.com/YOUR_USERNAME/ben-vs-talking-ben.git)
