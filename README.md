@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+ badge-1
+ HEAD
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0a09,50:7a5a22,100:c9a45c&height=240&section=header&text=MAISON%20AURELIA&fontSize=64&fontColor=f5efe3&animation=fadeIn&fontAlignY=40&desc=Timeless%20luxury%2C%20crafted%20in%20gold.&descAlignY=62&descSize=20" alt="Maison Aurelia banner" />
@@ -199,7 +200,7 @@ Released under the **MIT License**. Feel free to learn from it, adapt it and bui
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a45c,50:7a5a22,100:0b0a09&height=130&section=footer" alt="footer" />
 
 </div>
-=======
+
 # Ben vs. Talking Ben 🛸🐶
 
 A 100% **Python** single-page project with **zero backend**, **zero database**, and **maximum attitude**.
@@ -228,6 +229,32 @@ A 100% **Python** single-page project with **zero backend**, **zero database**, 
 git clone [https://github.com/YOUR_USERNAME/ben-vs-talking-ben.git](https://github.com/YOUR_USERNAME/ben-vs-talking-ben.git)
 cd ben-vs-talking-ben
 python app.py
->>>>>>> 8b6f89852d59dc5eb9e5be6d2ed21f675e04481f
-b a d g e   1  
+ 8b6f89852d59dc5eb9e5be6d2ed21f675e04481f
+b a d g e   1 
  
+ 
+
+
+# frontend-contribution-demo
+
+Frontend development practice
+
+## Accessibility Guidelines
+
+This project aims to provide an accessible user experience.
+
+- Use semantic HTML elements.
+- Add descriptive labels to form fields.
+- Provide alternative text for meaningful images.
+- Maintain sufficient color contrast.
+- Ensure keyboard navigation works correctly.
+
+## Form Validation Guidelines
+
+- Validate required fields before submission.
+- Display clear and helpful error messages.
+- Use appropriate HTML input types.
+- Provide accessible validation feedback.
+- Prevent invalid form submissions.
+- Clearly identify fields that require correction.
+ main
